@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Приглашение</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Georgia', serif;
+    background: linear-gradient(180deg, #fdfbf7, #f3ece3);
+    color: #5a4a42;
+}
+
+.container {
+    max-width: 420px;
+    margin: 30px auto;
+    background: rgba(255,255,255,0.95);
+    border-radius: 34px;
+    padding: 40px 26px;
+    box-shadow: 0 20px 45px rgba(0,0,0,0.08);
+    text-align: center;
+}
+
+.illustration {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+h1 {
+    font-size: 20px;
+    letter-spacing: 3px;
+    margin-bottom: 14px;
+}
+
+.subtitle {
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.names {
+    font-size: 26px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.line {
+    width: 70px;
+    height: 1px;
+    background: #d8cfc5;
+    margin: 22px auto;
+}
+
+.block {
+    font-size: 15px;
+    line-height: 1.7;
+    margin: 18px 0;
+}
+
+.btn {
+    display: block;
+    margin: 12px auto;
+    padding: 14px 28px;
+    border-radius: 30px;
+    background: #e9ddd0;
+    color: #5a4a42;
+    text-decoration: none;
+    font-size: 14px;
+    width: fit-content;
+}
+
+.switch {
+    margin-top: 20px;
+    font-size: 14px;
+    cursor: pointer;
+    color: #8a7a70;
+}
+
+.hidden {
+    display: none;
+}
+</style>
+
+<script>
+function toggleLang(lang) {
+    document.getElementById('ru').classList.add('hidden');
+    document.getElementById('kz').classList.add('hidden');
+    document.getElementById(lang).classList.remove('hidden');
+}
+
+function toggleMusic() {
+    const music = document.getElementById("music");
+    if (music.paused) {
+        music.play();
+    } else {
+        music.pause();
+    }
+}
+</script>
+</head>
+
+<body>
+
+<audio id="music" loop autoplay>
+  <source src="https://cdn.pixabay.com/audio/2022/03/15/audio_9c9bfa2f91.mp3" type="audio/mpeg">
+</audio>
+
+<div class="container">
+
+<div class="illustration">👼🌸🤍</div>
+
+<div class="switch">
+    <span onclick="toggleLang('ru')">RU</span> | 
+    <span onclick="toggleLang('kz')">KZ</span> | 
+    <span onclick="toggleMusic()">🎵 Музыка</span>
+</div>
+
+<!-- RU -->
+<div id="ru">
+    <h1>ПРИГЛАШЕНИЕ</h1>
+    <div class="subtitle">на волшебный семейный праздник</div>
+
+    <div class="names">1 годик Аиши</div>
+    <div class="names">и юбилей Розы</div>
+
+    <div class="line"></div>
+
+    <div class="block">
+        С огромной любовью приглашаем вас  
+        разделить с нами этот  
+        тёплый и светлый день 🤍
+    </div>
+
+    <div class="block">
+        📅 <b>28 марта 2026 года</b><br>
+        ⏰ <b>12:00</b><br><br>
+        📍 <b>Ресторан «VILLA GOLD»</b><br>
+        г. Атырау,  
+        пр-т Султана Бейбарыса, 248
+    </div>
+
+    <a class="btn" href="https://wa.me/77753534676?text=Подтверждаю%20присутствие%20на%2028%20марта">
+        💌 Подтвердить присутствие
+    </a>
+
+    <a class="btn" href="https://2gis.kz/atyrau/search/VILLA%20GOLD">
+        📍 Открыть карту
+    </a>
+</div>
+
+<!-- KZ -->
+<div id="kz" class="hidden">
+    <h1>ШАҚЫРУ</h1>
+    <div class="subtitle">ерекше отбасылық мерекеге</div>
+
+    <div class="names">Аишаның 1 жасы</div>
+    <div class="names">және Розаның мерейтойы</div>
+
+    <div class="line"></div>
+
+    <div class="block">
+        Сіздерді осы  
+        жылы әрі  
+        сиқырлы күнді  
+        бірге қарсы алуға  
+        қуана шақырамыз 🤍
+    </div>
+
+    <div class="block">
+        📅 28 наурыз 2026 жыл<br>
+        ⏰ 12:00<br><br>
+        📍 «VILLA GOLD» мейрамханасы<br>
+        Атырау қ.,  
+        Сұлтан Бейбарыс даңғ., 248
+    </div>
+
+    <a class="btn" href="https://wa.me/77753534676?text=28%20наурыздағы%20тойға%20келемін">
+        💌 Қатысуымды растаймын
+    </a>
+
+    <a class="btn" href="https://2gis.kz/atyrau/search/VILLA%20GOLD">
+        📍 Картадан ашу
+    </a>
+</div>
+
+<div class="illustration">🌸🕊️✨</div>
+
+</div>
+
+</body>
+</html>
